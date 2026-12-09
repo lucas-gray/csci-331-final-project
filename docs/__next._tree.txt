@@ -3,4 +3,4 @@
 :HL["/csci-331-final-project/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/csci-331-final-project/_next/static/chunks/04bwm9cdbss5x.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"B65_cZ5o-3UiHDCq6qsxI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"vxc9iWQujR_H7IZjgXAAN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

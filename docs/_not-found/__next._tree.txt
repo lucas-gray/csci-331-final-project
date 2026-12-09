@@ -1,4 +1,4 @@
 :HL["/csci-331-final-project/_next/static/chunks/1zhhi1zumrubu.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"B65_cZ5o-3UiHDCq6qsxI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"vxc9iWQujR_H7IZjgXAAN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

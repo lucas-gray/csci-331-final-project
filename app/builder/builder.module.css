@@ -120,13 +120,36 @@
     margin-top: 1rem;
 }
 
-.statusOk {
+.fitOk {
+    color: #1a7f37;
+}
+
+.fitWarn {
+    color: #b42318;
+}
+
+.slot.slotProblem {
+    border-color: #b42318;
+    box-shadow: inset 3px 0 0 #b42318;
+}
+
+.statusList {
+    display: grid;
+    gap: 0.4rem;
     margin-top: 1rem;
+    padding: 0;
+    list-style: none;
+}
+
+.statusPair {
+    font-weight: 600;
+}
+
+.statusOk {
     color: #1a7f37;
 }
 
 .statusWarn {
-    margin-top: 1rem;
     color: #b42318;
     font-weight: 700;
 }
