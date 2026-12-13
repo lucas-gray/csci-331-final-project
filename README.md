@@ -2,13 +2,13 @@
 
 Bike Builder — pick parts for a bike and check if they fit.
 
-Live site: https://ljb52.github.io/csci-331-final-project/
+Live site: https://lucas-gray.github.io/csci-331-final-project/
 
 ## Features
 
 - 15 part categories, from Frame to Brake Rotor
 - Pick one part per category; each pick is remembered
-- Seatpost diameter compatibility check: green when the frame and seatpost match, red when they don't
+- Interfacing parts compatibility check
 - All part data lives in `app/builder/parts.json` — adding a part means editing one file
 
 ## Tech stack
